@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unique Curtain Rails</title>
+  <meta name="description" content="Unique Curtain Rails - premium, durable curtain rails for homes, hotels, and offices. Request a quote today!">
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Unique Curtain Rails That Transform Your Space</h1>
+    <p>Premium designs, durable quality, and custom solutions for homes, hotels, and offices.<br>curtains available<br>lay by accepted</p>
+    <a href="#shop" class="btn">Shop Now</a>
+    <a href="#contact" class="btn">Request a Quote</a>
+    <br><br>
+    <button onclick="toggleMode()" class="btn">🌙 Dark Mode</button>
+  </header>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <a href="#about">About Us</a>
+    <a href="#shop">Products</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#testimonials">Testimonials</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- SHOP SECTION -->
+  <section id="shop">
+    <h2>Our Bestsellers</h2>
+    <div class="products">
+      <div class="card">
+        <img src="rails2.jpg" alt="Modern Aluminum Rail">
+        <h3>Modern Aluminum Rail</h3>
+        <p>Sleek design, easy installation.</p>
+        <a href="#contact" class="btn">Request Quote</a>
+      </div>
+      <div class="card">
+        <img src="rails3.jpg" alt="Classic Wooden Rail">
+        <h3>Classic Wooden Rail</h3>
+        <p>Timeless style, premium finish.</p>
+        <a href="#contact" class="btn">Request Quote</a>
+      </div>
+      <div class="card">
+        <img src="rails1.jpg" alt="Custom Rail">
+        <h3>Custom Rail</h3>
+        <p>Designed to fit your space perfectly.</p>
+        <a href="#contact" class="btn">Request Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <h2>Why Choose Us</h2>
+    <div class="features">
+      <div class="card">
+        <h3>🛠️ Durable Materials</h3>
+        <p>Built to last with premium finishes.</p>
+      </div>
+      <div class="card">
+        <h3>🎨 Stylish Designs</h3>
+        <p>Modern, classic, and custom options.</p>
+      </div>
+      <div class="card">
+        <h3>🤝 Trusted Service</h3>
+        <p>Reliable delivery and installation support.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <h2>See Our Work</h2>
+    <div class="gallery">
+      <img src="gallery1.jpg" alt="Living Room Installation">
+      <img src="gallery2.jpg" alt="Hotel Setup">
+      <img src="gallery3.jpg" alt="Office Space">
+    </div>
+  </section>
+
+  <!-- VIDEO -->
+  <section id="video">
+    <h2>Professional Curtain Rail Installation</h2>
+    <p>Watch how our experts install curtain rails with precision and care.</p>
+    <div class="video-container">
+      <video width="100%" height="450" controls>
+        <source src="video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <h2>What Clients Say</h2>
+    <div class="testimonials">
+      <div class="card">
+        <p>"The rails were perfect, and installation was seamless!"</p>
+        <strong>- Jane D., Homeowner</strong>
+      </div>
+      <div class="card">
+        <p>"Professional service and high-quality products."</p>
+        <strong>- Hotel Manager, City Inn</strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEAVE COMMENT -->
+  <section id="leave-comment">
+    <h2>Leave Your Comment</h2>
+    <p>Share your experience with our curtain rails. Your feedback helps us improve!</p>
+    <form onsubmit="window.open(
+      'https://wa.me/265888023610?text=' +
+      encodeURIComponent(
+        'Name: ' + this.name.value + '\n' +
+        'Comment: ' + this.comment.value
+      )
+    ); return false;">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <textarea name="comment" placeholder="Your Comment" rows="4" required></textarea>
+      <button type="submit">Send Comment</button>
+    </form>
+    <p style="margin-top:20px; font-style:italic; color:#555;">
+      All comments are sent directly to our WhatsApp.
+    </p>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>Crafting Quality</h2>
+    <p>We started with a vision to bring stylish, durable curtain rails to every home. Today, we serve clients across the region, combining craftsmanship with innovation.</p>
+    <a href="#contact" class="btn">Learn More</a>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Get in Touch</h2>
+    <p>Request a quote or talk to our team today via WhatsApp.</p>
+
+    <form onsubmit="window.open(
+      'https://wa.me/265888023610?text=' + 
+      encodeURIComponent(
+        'Name: ' + this.name.value + '\n' +
+        'Email: ' + this.email.value + '\n' +
+        'Phone: ' + this.phone.value + '\n' +
+        'Message: ' + this.message.value
+      )
+    ); return false;">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <input type="tel" name="phone" placeholder="Your Phone Number">
+      <textarea name="message" placeholder="Your Message" rows="5"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+
+    <p style="margin-top:20px; font-weight:600;">
+      📞 Or message us directly on WhatsApp: 
+      <a href="https://wa.me/265888023610" target="_blank" style="color:#f4b400;">
+        +265 888 023 610
+      </a>
+    </p>
+
+    <!-- Google Map -->
+    <div style="max-width:1000px; margin:40px auto;">
+      <iframe
+        width="100%"
+        height="350"
+        style="border:0; border-radius:10px;"
+        loading="lazy"
+        allowfullscreen
+        src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d3959.9999999999995!2d35.00248!3d-15.77532!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2smw!4v0000000000000">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 Unique Curtain Rails. All Rights Reserved.</p>
+    <p style="font-size:0.85em; margin-top:10px; opacity:0.8;">
+      Digitally transformed by 
+      <a href="https://otechy.tiiny.site" target="_blank" style="color:#f4b400;">Otechy Digital</a>
+    </p>
+  </footer>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
